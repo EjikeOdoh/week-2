@@ -46,14 +46,14 @@ let sentence = `Obi is a boy`
 
 // Challenge 1 - Print an array of numbers from 1 to 50
 
-let numbers = []
+// let numbers = []
 
-for (let i = 1; i <= 50; i++) {
-    //This is what you can change
-    numbers.unshift(i) 
-}
+// for (let i = 1; i <= 50; i++) {
+//     //This is what you can change
+//     numbers.unshift(i) 
+// }
 
-console.log(numbers)
+// console.log(numbers)
 
 //Challenge 2 - 50-1
 
@@ -77,4 +77,59 @@ console.log(numbers)
 // // console.log(jointNumbers)
 // const splitNumbers = jointNumbers.split(".")
 // // console.log(splitNumbers)
+
+//Challenge 3 - Print an array containing even numbers from 0 to 100
+
+let evenNumbers = []
+
+for (let number = 0; number <= 100; number += 2) {
+    evenNumbers.push(number)
+}
+
+// console.log(evenNumbers)
+
+
+// Challenge 4 - Print an array to contains numbers divisible by 3
+
+// let divisibleByThree = []
+// let indivisibleByThree  = []
+
+// for (let number = 0; number <= 100; number++) {
+
+//     let remainder = number % 3
+
+//     if (remainder === 0) {
+//         divisibleByThree.push(number)
+//     } else {
+//         indivisibleByThree.push(number)
+//     }
+// }
+
+// console.log(divisibleByThree)
+// console.log(indivisibleByThree)
+
+//Challenge - Martha & Deborah - Print
+
+
+/**
+ * Print an array of numbers from 0 t0 100
+ * If a number is divisible by 3, print "Fizz"
+ * If a number is divisible by 5, print "Buzz"
+ * If a number is divisible by both 3 and 5, print "FizzBuzz"
+ */
+
+let nums = []
+
+for (let i = 0; i <= 100; i++) {
+    if (i % 3 === 0) {
+        nums.push('Fizz')
+    } else if(i % 5 === 0) {
+        nums.push('Buzz')
+    }else {
+        nums.push(i)
+    }
+}
+
+console.log(nums)
+
 
