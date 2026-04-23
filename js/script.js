@@ -1,95 +1,80 @@
-//Loops - Repeated action
+const names = [
+    "Asiya",
+    "Jemila",
+    "Martha",
+    "Deborah",
+    [
+        "Oxblood",
+        "blue",
+        "pink",
+        "army-green",
+        [
+            1,
+            2,
+            8,
+            0,
+            true
+        ]
+    ]
+]
+// // console.log(names)
 
-/**
- * Challenge - Print numbers 1 to 10 in your browser console
- */
+// // console.log(names[0])
+// // console.log(names.length)
+// // console.log(names[4])
+// // console.log(names[3][2])
+// console.log(names[4][4][3])
+
+const letters = ['w', 'y', 's', 'a', undefined]
+const name = "Constantine"
+//  console.log(name.split())
+//  console.log(name.split(""))
+
+let sentence = `Obi is a boy`
+//  console.log(sentence.split())
+//  console.log(sentence.split(""))
+//  console.log(sentence.split(" "))
+
+//  const ip = "192.168.1.1"
+//  console.log(ip.split("."))
+
+//  const random = "Wasila-is-using-a-charger"
+//  console.log(random.split("-"))
 
 
-// WHILE loop
-let num = 1
+//  COMBINING ARRAYS AND LOOPS
 
-// console.log("Start")
+// Challenge 1 - Print an array of numbers from 1 to 50
 
-// while (num <= 3) {
-//    console.log(num)
-//     num = num + 1
-// }
+let numbers = []
 
-// console.log("Finish")
+for (let i = 1; i <= 50; i++) {
+    //This is what you can change
+    numbers.unshift(i) 
+}
 
-// Challenge - alert Odion 10 times in the browser
+console.log(numbers)
 
+//Challenge 2 - 50-1
 
+// let counter = 1
 
-// Print from 10 to 1 in the console
-
-// let count = 10
-
-// while (count >= 1) {
-//     console.log(count)
-//     // count = count - 1
-//     count --
-// }
-
-// Print from 0 to 10, in multiples of 2
-
-// let count = 0
-
-// while (count >= 10) {
-//     console.log(count)
-//     // count = count + 2
-//     count += 2
-// }
-
-
-// DO-WHILE
-// let count = 0
 // do {
-// console.log(count)
-// count += 2
-// } while (count >= 20)
+//     numbers.push(counter)
+//     counter += 1
+// } while (counter <= 50)
 
 
-// FOR loop
-
-// for (let i = 0; i < 10; i++) {
-//     // Code you want to run
-// }
-
-// let count = 1
-// while (count <= 50) {
-//     console.log(count)
-//     count++
+// let counter = 1
+// while (counter <= 50) {
+//     numbers.push(counter)
+//     counter++
 // }
 
 
-// Challenge - Print 1 to 50 in your console using the FOR loop
+// // console.log(numbers)
+// const jointNumbers = numbers.join(".")
+// // console.log(jointNumbers)
+// const splitNumbers = jointNumbers.split(".")
+// // console.log(splitNumbers)
 
-// for (let i = 1; i <= 50; i++) {
-//     console.log(i)
-// }
-
-
-//ARRAYS
-
-const myArray = ["Asiya", 4, "Jemila", true, "Gift", "Martha", "Deborah", undefined, [1, 2,3], false, 'Today is a great day', "Jemila is paying attention"]
-
-
-console.log(myArray)
-myArray.push("laptop")
-console.log(myArray)
-
-// myArray.pop()
-// console.log(myArray)
-
-// myArray.unshift("Emmanuel")
-// console.log(myArray)
-
-// myArray.shift()
-// console.log(myArray)
-
-// console.log(myArray.indexOf(undefined))
-
-// myArray.splice(7,2)
-// myArray.splice(7, 2, "undefined", "array")
-// console.log(myArray)
